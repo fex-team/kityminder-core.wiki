@@ -1,18 +1,7 @@
-Welcome to the kityminder-core wiki!
-## Index
+欢迎使用 KityMinder 核心文档。
 
-* [命令](#command)
-* [接口](#api)
-* [核心类](#core-classes)
+## 索引
 
-## Command
-
-TODO
-
-## API
-
-TODO
-
-## Core Classes
-
-TODO
+* [命令](#wiki/command)
+* [接口](#wiki/api)
+* [核心类](#wiki/core-classes)
