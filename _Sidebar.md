@@ -1,3 +1,4 @@
-* [命令](wiki/command)
-* [接口](wiki/api)
-* [核心类](wiki/core-classes)
+* [基本使用](home)
+* [命令](command)
+* [接口](api)
+* [核心类](core-classes)
