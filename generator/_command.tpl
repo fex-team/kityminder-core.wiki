@@ -19,7 +19,7 @@
 
 ## 命令列表
 
-### 速查
+### 速查<a name="menu"></a>
 
 |命令|说明|
 |---|---|
@@ -29,6 +29,8 @@
 
 {% for command in commands %}
 ### {{ command.command }}
+
+[⬅ 返回目录](#menu)
 
 {{ command.description }}
 

@@ -19,7 +19,7 @@
 
 ## 命令列表
 
-### 速查
+### 速查<a name="menu"></a>
 
 |命令|说明|
 |---|---|
@@ -67,6 +67,8 @@
 
 ### AppendChildNode
 
+[⬅ 返回目录](#menu)
+
 添加子节点到选中的节点中
 
 ```js
@@ -91,6 +93,8 @@ state | 说明
 -1 | 当前没有选中的节点
 
 ### AppendSiblingNode
+
+[⬅ 返回目录](#menu)
 
 添加选中的节点的兄弟节点
 
@@ -117,6 +121,8 @@ state | 说明
 
 ### Arrange
 
+[⬅ 返回目录](#menu)
+
 调整选中节点的位置
 
 ```js
@@ -142,6 +148,8 @@ state | 说明
 
 ### ArrangeDown
 
+[⬅ 返回目录](#menu)
+
 向下调整选中节点的位置
 
 快捷键：`Alt + Down`
@@ -164,6 +172,8 @@ state | 说明
 
 ### ArrangeUp
 
+[⬅ 返回目录](#menu)
+
 向上调整选中节点的位置
 
 快捷键：`Alt + Up`
@@ -185,6 +195,8 @@ state | 说明
 -1 | 其它情况
 
 ### Background
+
+[⬅ 返回目录](#menu)
 
 设置选中节点的背景颜色
 
@@ -221,6 +233,8 @@ var value = minder.queryCommandValue('Background');
 
 ### Bold
 
+[⬅ 返回目录](#menu)
+
 加粗选中的节点
 
 快捷键：`Ctrl + B`
@@ -243,6 +257,8 @@ state | 说明
 1 | 当前已选中的节点已加粗
 
 ### Camera
+
+[⬅ 返回目录](#menu)
 
 设置当前视野的中心位置到某个节点上
 
@@ -269,6 +285,8 @@ state | 说明
 
 ### ClearStyle
 
+[⬅ 返回目录](#menu)
+
 移除选中节点的样式，包括字体、字号、粗体、斜体、背景色、字体色
 
 ```js
@@ -286,6 +304,8 @@ state | 说明
 -1 | 其它情况
 
 ### Copy
+
+[⬅ 返回目录](#menu)
 
 复制当前选中的节点
 
@@ -309,6 +329,8 @@ state | 说明
 
 ### CopyStyle
 
+[⬅ 返回目录](#menu)
+
 拷贝选中节点的当前样式，包括字体、字号、粗体、斜体、背景色、字体色
 
 ```js
@@ -326,6 +348,8 @@ state | 说明
 -1 | 当前没有选中的节点
 
 ### Cut
+
+[⬅ 返回目录](#menu)
 
 剪切当前选中的节点
 
@@ -349,6 +373,8 @@ state | 说明
 
 ### EditNode
 
+[⬅ 返回目录](#menu)
+
 编辑选中的节点
 
 ```js
@@ -366,6 +392,8 @@ state | 说明
 -1 | 当前没有选中的节点
 
 ### Expand
+
+[⬅ 返回目录](#menu)
 
 展开当前选中的节点，保证其可见
 
@@ -392,6 +420,8 @@ state | 说明
 
 ### ExpandToLevel
 
+[⬅ 返回目录](#menu)
+
 展开脑图到指定的层级
 
 ```js
@@ -415,6 +445,8 @@ state | 说明
 0 | 一直可用
 
 ### FontFamily
+
+[⬅ 返回目录](#menu)
 
 设置选中节点的字体
 
@@ -451,6 +483,8 @@ var value = minder.queryCommandValue('FontFamily');
 
 ### FontSize
 
+[⬅ 返回目录](#menu)
+
 设置选中节点的字体大小
 
 ```js
@@ -485,6 +519,8 @@ var value = minder.queryCommandValue('FontSize');
 
 
 ### ForeColor
+
+[⬅ 返回目录](#menu)
 
 设置选中节点的字体颜色
 
@@ -521,6 +557,8 @@ var value = minder.queryCommandValue('ForeColor');
 
 ### Hand
 
+[⬅ 返回目录](#menu)
+
 切换抓手状态，抓手状态下，鼠标拖动将拖动视野，而不是创建选区
 
 ```js
@@ -538,6 +576,8 @@ state | 说明
 1 | 当前是抓手状态
 
 ### HyperLink
+
+[⬅ 返回目录](#menu)
 
 为选中的节点添加超链接
 
@@ -575,6 +615,8 @@ var value = minder.queryCommandValue('HyperLink');
 
 ### Image
 
+[⬅ 返回目录](#menu)
+
 为选中的节点添加图片
 
 ```js
@@ -611,6 +653,8 @@ var value = minder.queryCommandValue('Image');
 
 ### Italic
 
+[⬅ 返回目录](#menu)
+
 加斜选中的节点
 
 快捷键：`Ctrl + I`
@@ -633,6 +677,8 @@ state | 说明
 1 | 当前已选中的节点已加斜
 
 ### Layout
+
+[⬅ 返回目录](#menu)
 
 设置选中节点的布局&lt;br&gt;允许使用的布局可以使用 `kityminder.Minder.getLayoutList()` 查询
 
@@ -669,6 +715,8 @@ var value = minder.queryCommandValue('Layout');
 
 ### Move
 
+[⬅ 返回目录](#menu)
+
 指定方向移动当前视野
 
 ```js
@@ -693,6 +741,8 @@ state | 说明
 0 | 始终可用
 
 ### Note
+
+[⬅ 返回目录](#menu)
 
 设置节点的备注信息
 
@@ -719,6 +769,8 @@ state | 说明
 
 ### Paste
 
+[⬅ 返回目录](#menu)
+
 粘贴已复制的节点到每一个当前选中的节点上
 
 快捷键：`Ctrl + V`
@@ -741,6 +793,8 @@ state | 说明
 
 ### PasteStyle
 
+[⬅ 返回目录](#menu)
+
 粘贴已拷贝的样式到选中的节点上，包括字体、字号、粗体、斜体、背景色、字体色
 
 ```js
@@ -758,6 +812,8 @@ state | 说明
 -1 | 当前没有选中的节点，或者没有复制的样式
 
 ### Priority
+
+[⬅ 返回目录](#menu)
 
 设置节点的优先级信息
 
@@ -784,6 +840,8 @@ state | 说明
 
 ### Progress
 
+[⬅ 返回目录](#menu)
+
 设置节点的进度信息（添加一个进度小图标）
 
 ```js
@@ -809,6 +867,8 @@ state | 说明
 
 ### Redo
 
+[⬅ 返回目录](#menu)
+
 重做下一步已回退的操作
 
 ```js
@@ -827,6 +887,8 @@ state | 说明
 
 ### RemoveNode
 
+[⬅ 返回目录](#menu)
+
 移除选中的节点
 
 ```js
@@ -844,6 +906,8 @@ state | 说明
 -1 | 当前没有选中的节点
 
 ### ResetLayout
+
+[⬅ 返回目录](#menu)
 
 重设选中节点的布局，如果当前没有选中的节点，重设整个脑图的布局
 
@@ -872,6 +936,8 @@ var value = minder.queryCommandValue('ResetLayout');
 
 ### Resource
 
+[⬅ 返回目录](#menu)
+
 设置节点的资源标签
 
 ```js
@@ -895,6 +961,8 @@ var value = minder.queryCommandValue('Resource');
 
 
 ### Template
+
+[⬅ 返回目录](#menu)
 
 设置当前脑图的模板
 
@@ -930,6 +998,8 @@ var value = minder.queryCommandValue('Template');
 
 ### Theme
 
+[⬅ 返回目录](#menu)
+
 设置当前脑图的主题
 
 ```js
@@ -964,6 +1034,8 @@ var value = minder.queryCommandValue('Theme');
 
 ### Undo
 
+[⬅ 返回目录](#menu)
+
 回退上一步操作
 
 ```js
@@ -981,6 +1053,8 @@ state | 说明
 -1 | 当前没有可回退的内容
 
 ### Zoom
+
+[⬅ 返回目录](#menu)
 
 缩放当前的视野到一定的比例（百分比）
 
@@ -1006,6 +1080,8 @@ state | 说明
 
 ### ZoomIn
 
+[⬅ 返回目录](#menu)
+
 放大当前的视野到下一个比例等级（百分比）
 
 快捷键：`=`
@@ -1027,6 +1103,8 @@ state | 说明
 -1 | 其它情况
 
 ### ZoomOut
+
+[⬅ 返回目录](#menu)
 
 缩小当前的视野到上一个比例等级（百分比）
 
