@@ -24,7 +24,7 @@
 |命令|说明|
 |---|---|
 {% for command in commands -%}
-| [{{command.command}}](#{{command.command}}) | {% autoescape %}{{command.description}}{% endautoescape %} |
+| [{{command.command}}](#{{command.command|lower}}) | {% autoescape %}{{command.description}}{% endautoescape %} |
 {% endfor %}
 
 {% for command in commands %}

@@ -23,45 +23,45 @@
 
 |命令|说明|
 |---|---|
-| [AppendChildNode](#AppendChildNode) | 添加子节点到选中的节点中 |
-| [AppendSiblingNode](#AppendSiblingNode) | 添加选中的节点的兄弟节点 |
-| [Arrange](#Arrange) | 调整选中节点的位置 |
-| [ArrangeDown](#ArrangeDown) | 向下调整选中节点的位置 |
-| [ArrangeUp](#ArrangeUp) | 向上调整选中节点的位置 |
-| [Background](#Background) | 设置选中节点的背景颜色 |
-| [Bold](#Bold) | 加粗选中的节点 |
-| [Camera](#Camera) | 设置当前视野的中心位置到某个节点上 |
-| [ClearStyle](#ClearStyle) | 移除选中节点的样式，包括字体、字号、粗体、斜体、背景色、字体色 |
-| [Copy](#Copy) | 复制当前选中的节点 |
-| [CopyStyle](#CopyStyle) | 拷贝选中节点的当前样式，包括字体、字号、粗体、斜体、背景色、字体色 |
-| [Cut](#Cut) | 剪切当前选中的节点 |
-| [EditNode](#EditNode) | 编辑选中的节点 |
-| [Expand](#Expand) | 展开当前选中的节点，保证其可见 |
-| [ExpandToLevel](#ExpandToLevel) | 展开脑图到指定的层级 |
-| [FontFamily](#FontFamily) | 设置选中节点的字体 |
-| [FontSize](#FontSize) | 设置选中节点的字体大小 |
-| [ForeColor](#ForeColor) | 设置选中节点的字体颜色 |
-| [Hand](#Hand) | 切换抓手状态，抓手状态下，鼠标拖动将拖动视野，而不是创建选区 |
-| [HyperLink](#HyperLink) | 为选中的节点添加超链接 |
-| [Image](#Image) | 为选中的节点添加图片 |
-| [Italic](#Italic) | 加斜选中的节点 |
-| [Layout](#Layout) | 设置选中节点的布局<br>允许使用的布局可以使用 `kityminder.Minder.getLayoutList()` 查询 |
-| [Move](#Move) | 指定方向移动当前视野 |
-| [Note](#Note) | 设置节点的备注信息 |
-| [Paste](#Paste) | 粘贴已复制的节点到每一个当前选中的节点上 |
-| [PasteStyle](#PasteStyle) | 粘贴已拷贝的样式到选中的节点上，包括字体、字号、粗体、斜体、背景色、字体色 |
-| [Priority](#Priority) | 设置节点的优先级信息 |
-| [Progress](#Progress) | 设置节点的进度信息（添加一个进度小图标） |
-| [Redo](#Redo) | 重做下一步已回退的操作 |
-| [RemoveNode](#RemoveNode) | 移除选中的节点 |
-| [ResetLayout](#ResetLayout) | 重设选中节点的布局，如果当前没有选中的节点，重设整个脑图的布局 |
-| [Resource](#Resource) | 设置节点的资源标签 |
-| [Template](#Template) | 设置当前脑图的模板 |
-| [Theme](#Theme) | 设置当前脑图的主题 |
-| [Undo](#Undo) | 回退上一步操作 |
-| [Zoom](#Zoom) | 缩放当前的视野到一定的比例（百分比） |
-| [ZoomIn](#ZoomIn) | 放大当前的视野到下一个比例等级（百分比） |
-| [ZoomOut](#ZoomOut) | 缩小当前的视野到上一个比例等级（百分比） |
+| [AppendChildNode](#appendchildnode) | 添加子节点到选中的节点中 |
+| [AppendSiblingNode](#appendsiblingnode) | 添加选中的节点的兄弟节点 |
+| [Arrange](#arrange) | 调整选中节点的位置 |
+| [ArrangeDown](#arrangedown) | 向下调整选中节点的位置 |
+| [ArrangeUp](#arrangeup) | 向上调整选中节点的位置 |
+| [Background](#background) | 设置选中节点的背景颜色 |
+| [Bold](#bold) | 加粗选中的节点 |
+| [Camera](#camera) | 设置当前视野的中心位置到某个节点上 |
+| [ClearStyle](#clearstyle) | 移除选中节点的样式，包括字体、字号、粗体、斜体、背景色、字体色 |
+| [Copy](#copy) | 复制当前选中的节点 |
+| [CopyStyle](#copystyle) | 拷贝选中节点的当前样式，包括字体、字号、粗体、斜体、背景色、字体色 |
+| [Cut](#cut) | 剪切当前选中的节点 |
+| [EditNode](#editnode) | 编辑选中的节点 |
+| [Expand](#expand) | 展开当前选中的节点，保证其可见 |
+| [ExpandToLevel](#expandtolevel) | 展开脑图到指定的层级 |
+| [FontFamily](#fontfamily) | 设置选中节点的字体 |
+| [FontSize](#fontsize) | 设置选中节点的字体大小 |
+| [ForeColor](#forecolor) | 设置选中节点的字体颜色 |
+| [Hand](#hand) | 切换抓手状态，抓手状态下，鼠标拖动将拖动视野，而不是创建选区 |
+| [HyperLink](#hyperlink) | 为选中的节点添加超链接 |
+| [Image](#image) | 为选中的节点添加图片 |
+| [Italic](#italic) | 加斜选中的节点 |
+| [Layout](#layout) | 设置选中节点的布局<br>允许使用的布局可以使用 `kityminder.Minder.getLayoutList()` 查询 |
+| [Move](#move) | 指定方向移动当前视野 |
+| [Note](#note) | 设置节点的备注信息 |
+| [Paste](#paste) | 粘贴已复制的节点到每一个当前选中的节点上 |
+| [PasteStyle](#pastestyle) | 粘贴已拷贝的样式到选中的节点上，包括字体、字号、粗体、斜体、背景色、字体色 |
+| [Priority](#priority) | 设置节点的优先级信息 |
+| [Progress](#progress) | 设置节点的进度信息（添加一个进度小图标） |
+| [Redo](#redo) | 重做下一步已回退的操作 |
+| [RemoveNode](#removenode) | 移除选中的节点 |
+| [ResetLayout](#resetlayout) | 重设选中节点的布局，如果当前没有选中的节点，重设整个脑图的布局 |
+| [Resource](#resource) | 设置节点的资源标签 |
+| [Template](#template) | 设置当前脑图的模板 |
+| [Theme](#theme) | 设置当前脑图的主题 |
+| [Undo](#undo) | 回退上一步操作 |
+| [Zoom](#zoom) | 缩放当前的视野到一定的比例（百分比） |
+| [ZoomIn](#zoomin) | 放大当前的视野到下一个比例等级（百分比） |
+| [ZoomOut](#zoomout) | 缩小当前的视野到上一个比例等级（百分比） |
 
 
 
