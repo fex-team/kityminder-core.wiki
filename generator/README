@@ -1,0 +1,8 @@
+KityMinder Document Generator
+===
+
+Requires swig:
+
+```bash
+npm install swig --save
+```
