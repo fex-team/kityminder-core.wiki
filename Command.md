@@ -52,13 +52,11 @@
 | [PasteStyle](#pastestyle) | 粘贴已拷贝的样式到选中的节点上，包括字体、字号、粗体、斜体、背景色、字体色 |
 | [Priority](#priority) | 设置节点的优先级信息 |
 | [Progress](#progress) | 设置节点的进度信息（添加一个进度小图标） |
-| [Redo](#redo) | 重做下一步已回退的操作 |
 | [RemoveNode](#removenode) | 移除选中的节点 |
 | [ResetLayout](#resetlayout) | 重设选中节点的布局，如果当前没有选中的节点，重设整个脑图的布局 |
 | [Resource](#resource) | 设置节点的资源标签 |
 | [Template](#template) | 设置当前脑图的模板 |
 | [Theme](#theme) | 设置当前脑图的主题 |
-| [Undo](#undo) | 回退上一步操作 |
 | [Zoom](#zoom) | 缩放当前的视野到一定的比例（百分比） |
 | [ZoomIn](#zoomin) | 放大当前的视野到下一个比例等级（百分比） |
 | [ZoomOut](#zoomout) | 缩小当前的视野到上一个比例等级（百分比） |
@@ -865,26 +863,6 @@ state | 说明
 0 | 当前有选中的节点
 -1 | 当前没有选中的节点
 
-### Redo
-
-[⬅ 返回目录](#menu)
-
-重做下一步已回退的操作
-
-```js
-minder.execCommand('Redo');
-```
-#### 状态说明
-
-```js
-var state = minder.queryCommandState('Redo');
-```
-
-state | 说明
----|---
-0 | 当前有可重做的内容
--1 | 当前没有可重做的内容
-
 ### RemoveNode
 
 [⬅ 返回目录](#menu)
@@ -1030,27 +1008,6 @@ var value = minder.queryCommandValue('Theme');
 ```
 
 返回当前的主题名称
-
-
-### Undo
-
-[⬅ 返回目录](#menu)
-
-回退上一步操作
-
-```js
-minder.execCommand('Undo');
-```
-#### 状态说明
-
-```js
-var state = minder.queryCommandState('Undo');
-```
-
-state | 说明
----|---
-0 | 当前有可回退的内容
--1 | 当前没有可回退的内容
 
 ### Zoom
 
