@@ -625,7 +625,7 @@ minder.execCommand('Image', url, title);
 
 参数|类型|说明
 ---|---|---
-url|`string` | 图片的 URL，设置为 null 移除
+url|`string` | 图片的 URL，设置为空字符串 '' 为移除图片
 title|`string` | 图片的说明
 
 #### 状态说明
