@@ -1,0 +1,3 @@
+minder.on('shownoterequest',(ev)=>{
+ ...
+})
