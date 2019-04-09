@@ -9,7 +9,7 @@ KityMinder 的事件分为：
 
 * 交互事件: `click`, `dblclick`, `mousedown`, `mousemove`, `mouseup`, `keydown`, `keyup`, `keypress`, `touchstart`, `touchend`, `touchmove`
 
-* Command 事件: `beforecommand`, `precommand`, `aftercommand`
+* Command 事件: `beforeExecCommand`, `preExecCommand`, `afterExecCommand`
 
 * 交互事件：`selectionchange`, `contentchange`, `interactchange`
 
